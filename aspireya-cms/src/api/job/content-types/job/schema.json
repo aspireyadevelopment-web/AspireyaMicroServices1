@@ -1,0 +1,43 @@
+{
+  "kind": "collectionType",
+  "collectionName": "jobs",
+  "info": {
+    "singularName": "job",
+    "pluralName": "jobs",
+    "displayName": "Job",
+    "description": "Career job listings and opportunities"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "company": {
+      "type": "string",
+      "required": true
+    },
+    "location": {
+      "type": "string"
+    },
+    "jobType": {
+      "type": "enumeration",
+      "enum": ["Full-time", "Part-time", "Internship", "Contract"]
+    },
+    "salary": {
+      "type": "string"
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "requirements": {
+      "type": "json"
+    },
+    "applyUrl": {
+      "type": "string"
+    }
+  }
+}

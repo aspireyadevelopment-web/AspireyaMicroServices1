@@ -1,0 +1,32 @@
+﻿{
+    "attributes":  {
+                       "siteName":  {
+                                        "type":  "string"
+                                    },
+                       "twitterUrl":  {
+                                          "type":  "string"
+                                      },
+                       "contactEmail":  {
+                                            "type":  "email"
+                                        },
+                       "contactPhone":  {
+                                            "type":  "string"
+                                        },
+                       "githubUrl":  {
+                                         "type":  "string"
+                                     }
+                   },
+    "pluginOptions":  {
+
+                      },
+    "kind":  "singleType",
+    "collectionName":  "site-configurations",
+    "options":  {
+                    "draftAndPublish":  true
+                },
+    "info":  {
+                 "pluralName":  "site-configurations",
+                 "displayName":  "site-configuration",
+                 "singularName":  "site-configuration"
+             }
+}

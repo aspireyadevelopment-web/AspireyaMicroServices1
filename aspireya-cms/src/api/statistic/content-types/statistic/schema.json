@@ -1,0 +1,26 @@
+﻿{
+    "attributes":  {
+                       "label":  {
+                                     "type":  "string"
+                                 },
+                       "icon":  {
+                                    "type":  "string"
+                                },
+                       "value":  {
+                                     "type":  "string"
+                                 }
+                   },
+    "pluginOptions":  {
+
+                      },
+    "kind":  "collectionType",
+    "collectionName":  "statistics",
+    "options":  {
+                    "draftAndPublish":  true
+                },
+    "info":  {
+                 "pluralName":  "statistics",
+                 "displayName":  "statistic",
+                 "singularName":  "statistic"
+             }
+}

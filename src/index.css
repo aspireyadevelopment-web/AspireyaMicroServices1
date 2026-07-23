@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-primary: #F97316;
+  --color-primary-dark: #EA580C;
+  --color-secondary: #7C3AED;
+  --color-secondary-dark: #6D28D9;
+  --color-success: #16A34A;
+  --color-background: #FFFFFF;
+  --color-alt-background: #F8FAFC;
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #64748B;
+  --color-border: #E2E8F0;
+}
+
+/* =============================================
+   CAREER INTELLIGENCE PLATFORM — DESIGN SYSTEM
+   Primary: #F97316 | Secondary: #7C3AED
+   Background: #FFFFFF | Text: #0F172A
+   ============================================= */
+
+@layer base {
+  body {
+    background-color: #FFFFFF;
+    color: #0F172A;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer utilities {
+  /* ============ CAREER CARDS ============ */
+  .career-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
+    transition: all 0.2s ease-in-out;
+  }
+
+  .career-card:hover {
+    border-color: #F97316;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
+    transform: translateY(-2px);
+  }
+
+  /* ============ GRADIENT TEXT (MINIMAL) ============ */
+  .gradient-text {
+    background: linear-gradient(135deg, #F97316 0%, #7C3AED 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* ============ BUTTONS ============ */
+  .btn-primary {
+    background: #F97316;
+    color: #FFFFFF;
+    font-weight: 600;
+    padding: 10px 24px;
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease;
+    cursor: pointer;
+  }
+
+  .btn-primary:hover {
+    background: #EA580C;
+    box-shadow: 0 4px 6px -1px rgba(249, 115, 22, 0.2);
+  }
+
+  .btn-outline {
+    background: #FFFFFF;
+    color: #0F172A;
+    font-weight: 600;
+    padding: 10px 24px;
+    border-radius: 8px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+    transition: all 0.2s ease;
+    cursor: pointer;
+  }
+
+  .btn-outline:hover {
+    border-color: #F97316;
+    background: #FAFAFA;
+    color: #F97316;
+  }
+
+  /* ============ GRID BACKGROUND (SUBTLE) ============ */
+  .grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(226, 232, 240, 0.4) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(226, 232, 240, 0.4) 1px, transparent 1px);
+    background-size: 48px 48px;
+    background-color: #F8FAFC;
+  }
+
+  /* ============ BADGE STYLES ============ */
+  .badge-orange {
+    background: rgba(249, 115, 22, 0.1);
+    color: #EA580C;
+    border: 1px solid rgba(249, 115, 22, 0.2);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .badge-purple {
+    background: rgba(124, 58, 237, 0.1);
+    color: #6D28D9;
+    border: 1px solid rgba(124, 58, 237, 0.2);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+}
+
+/* ============ SCROLLBAR ============ */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F8FAFC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* ============ ANIMATIONS (CLEAN/MINIMAL) ============ */
+@keyframes fade-up {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.4s ease-out forwards;
+}
+
+/* ============ SECTION SPACING ============ */
+.section-padding {
+  padding: 64px 0;
+}
+
+/* ============ STAT NUMBER STYLE ============ */
+.stat-number {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+/* ============ TIMELINE STYLES ============ */
+.timeline-line {
+  position: absolute;
+  left: 20px;
+  top: 40px;
+  bottom: 0;
+  width: 2px;
+  background: #E2E8F0;
+  border-radius: 2px;
+}
+
+.timeline-dot {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.timeline-dot.active {
+  border-color: #F97316;
+  background: #FFF7ED;
+}
+
+/* ============ CHAT BUBBLE STYLES ============ */
+.chat-bubble-user {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  color: #0F172A;
+  border-radius: 12px 12px 2px 12px;
+}
+
+.chat-bubble-ai {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  color: #0F172A;
+  border-radius: 12px 12px 12px 2px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+/* ============ FORM INPUT STYLES ============ */
+.career-input {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #0F172A;
+  transition: all 0.2s ease;
+  outline: none;
+  width: 100%;
+}
+
+.career-input:focus {
+  border-color: #F97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.1);
+}
+
+.career-input::placeholder {
+  color: #94A3B8;
+}

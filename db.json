@@ -1,0 +1,962 @@
+{
+  "users": [
+    {
+      "completedLessons": [],
+      "completedCourses": [],
+      "bookmarks": [],
+      "enrolledCourses": [],
+      "enrollmentDetails": {},
+      "certificates": [],
+      "badges": [],
+      "points": 0,
+      "streak": 1
+    },
+    {
+      "smsNotificationsEnabled": true,
+      "completedLessons": [
+        "sd-l1"
+      ],
+      "completedCourses": [],
+      "certificates": [],
+      "createdAt": "2026-07-10T19:01:52.327Z",
+      "enrolledCourses": [
+        "sys-design"
+      ],
+      "phone": "27146724572",
+      "enrollmentDetails": {
+        "sys-design": {
+          "qualification": "Undergraduate",
+          "enrolledAt": "2026-07-10T19:02:22.581Z",
+          "objective": "Skill Upgrading",
+          "experienceLevel": "Beginner",
+          "hoursPerWeek": "5-10 hours",
+          "fullName": "siya "
+        }
+      },
+      "email": "siya@20gmail.com",
+      "name": "siya ",
+      "role": "student",
+      "points": 250,
+      "bookmarks": [],
+      "streak": 1,
+      "id": "u_6867843e",
+      "emailNotificationsEnabled": true,
+      "badges": []
+    },
+    {
+      "badges": [
+        {
+          "color": "#3b82f6",
+          "id": "badge-enroll-prompt-eng",
+          "icon": "BookOpen",
+          "description": "Enrolled in Mastering Prompt Engineering for Developers to master Prompt Engineering",
+          "unlockedAt": "2026-07-10T18:19:38.557Z",
+          "name": "Prompt Engineering Scholar"
+        }
+      ],
+      "name": "divya",
+      "email": "divyadikkar07@gmail.com",
+      "role": "student",
+      "points": 200,
+      "id": "u_89cc152a",
+      "emailNotificationsEnabled": true,
+      "bookmarks": [],
+      "streak": 5,
+      "smsNotificationsEnabled": true,
+      "completedLessons": [],
+      "enrolledCourses": [
+        "prompt-eng"
+      ],
+      "phone": "09325449841",
+      "enrollmentDetails": {
+        "prompt-eng": {
+          "hoursPerWeek": "5-10 hours",
+          "fullName": "divya",
+          "objective": "Career Transition",
+          "experienceLevel": "Beginner",
+          "enrolledAt": "2026-07-10T18:19:38.557Z",
+          "qualification": "Undergraduate"
+        }
+      },
+      "completedCourses": [],
+      "certificates": [],
+      "createdAt": "2026-07-10T18:13:08.717Z"
+    },
+    {
+      "role": "student",
+      "email": "riya@gmail.com",
+      "name": "Riya ",
+      "badges": [
+        {
+          "id": "badge-welcome",
+          "color": "#a855f7",
+          "name": "Aspiring Mind",
+          "icon": "Sparkles",
+          "description": "Joined Aspireya 3D learning network",
+          "unlockedAt": "2026-07-11T06:26:08.689Z"
+        }
+      ],
+      "bookmarks": [],
+      "streak": 1,
+      "id": "u_a13742b0",
+      "emailNotificationsEnabled": true,
+      "points": 100,
+      "completedLessons": [],
+      "smsNotificationsEnabled": true,
+      "createdAt": "2026-07-11T06:26:08.689Z",
+      "certificates": [],
+      "completedCourses": [],
+      "phone": "2548415225",
+      "enrolledCourses": [],
+      "enrollmentDetails": {}
+    },
+    {
+      "completedCourses": [],
+      "certificates": [],
+      "createdAt": "2026-07-14T15:43:24.393Z",
+      "phone": "9325449841",
+      "enrollmentDetails": {
+        "6": {
+          "hoursPerWeek": "5-10 hours",
+          "fullName": "divya",
+          "enrolledAt": "2026-07-14T15:51:51.007Z",
+          "qualification": "Undergraduate",
+          "experienceLevel": "Beginner",
+          "objective": "Career Transition"
+        },
+        "34": {
+          "hoursPerWeek": "5-10 hours",
+          "fullName": "divya",
+          "experienceLevel": "Beginner",
+          "objective": "Career Transition",
+          "enrolledAt": "2026-07-15T06:18:30.558Z",
+          "qualification": "Undergraduate"
+        },
+        "35": {
+          "objective": "Career Transition",
+          "experienceLevel": "Beginner",
+          "qualification": "Undergraduate",
+          "enrolledAt": "2026-07-15T08:47:31.092Z",
+          "fullName": "divya",
+          "hoursPerWeek": "5-10 hours"
+        },
+        "course-1": {
+          "fullName": "divya",
+          "hoursPerWeek": "5-10 hours",
+          "objective": "Career Transition",
+          "experienceLevel": "Beginner",
+          "qualification": "Undergraduate",
+          "enrolledAt": "2026-07-15T09:07:39.557Z"
+        },
+        "prompt-eng": {
+          "objective": "Career Transition",
+          "experienceLevel": "Beginner",
+          "qualification": "Undergraduate",
+          "enrolledAt": "2026-07-14T15:43:49.294Z",
+          "fullName": "divya",
+          "hoursPerWeek": "5-10 hours"
+        },
+        "sys-design": {
+          "enrolledAt": "2026-07-15T09:08:32.296Z",
+          "qualification": "Undergraduate",
+          "experienceLevel": "Beginner",
+          "objective": "Career Transition",
+          "hoursPerWeek": "5-10 hours",
+          "fullName": "divya"
+        }
+      },
+      "enrolledCourses": [
+        "prompt-eng",
+        "6",
+        "34",
+        "35",
+        "course-1",
+        "sys-design"
+      ],
+      "completedLessons": [],
+      "smsNotificationsEnabled": true,
+      "streak": 1,
+      "bookmarks": [
+        "sys-design"
+      ],
+      "emailNotificationsEnabled": true,
+      "id": "u_215d665c",
+      "points": 700,
+      "role": "student",
+      "email": "divyadikkar01@gmail.com",
+      "badges": [
+        {
+          "color": "#a855f7",
+          "id": "badge-welcome",
+          "icon": "Sparkles",
+          "unlockedAt": "2026-07-14T15:43:24.393Z",
+          "description": "Joined Aspireya 3D learning network",
+          "name": "Aspiring Mind"
+        },
+        {
+          "name": "Prompt Engineering Scholar",
+          "description": "Enrolled in Mastering Prompt Engineering for Developers to master Prompt Engineering",
+          "unlockedAt": "2026-07-14T15:43:49.294Z",
+          "icon": "BookOpen",
+          "id": "badge-enroll-prompt-eng",
+          "color": "#3b82f6"
+        },
+        {
+          "icon": "BookOpen",
+          "description": "Enrolled in Advanced System Design & Scalability to master System Design",
+          "unlockedAt": "2026-07-15T09:08:32.296Z",
+          "name": "System Design Scholar",
+          "color": "#3b82f6",
+          "id": "badge-enroll-sys-design"
+        }
+      ],
+      "name": "divya"
+    },
+    {
+      "email": "divyadikkar43@gmail.com",
+      "badges": [
+        {
+          "color": "#a855f7",
+          "id": "badge-welcome",
+          "unlockedAt": "2026-07-14T16:24:36.196Z",
+          "icon": "Sparkles",
+          "description": "Joined Aspireya 3D learning network",
+          "name": "Aspiring Mind"
+        },
+        {
+          "icon": "BookOpen",
+          "unlockedAt": "2026-07-14T16:24:54.985Z",
+          "description": "Enrolled in Mastering Prompt Engineering for Developers to master Prompt Engineering",
+          "name": "Prompt Engineering Scholar",
+          "color": "#3b82f6",
+          "id": "badge-enroll-prompt-eng"
+        }
+      ],
+      "name": "divya",
+      "role": "student",
+      "points": 400,
+      "bookmarks": [],
+      "streak": 1,
+      "id": "u_9af98d3b",
+      "emailNotificationsEnabled": true,
+      "smsNotificationsEnabled": true,
+      "completedLessons": [],
+      "completedCourses": [],
+      "createdAt": "2026-07-14T16:24:36.196Z",
+      "certificates": [],
+      "enrolledCourses": [
+        "prompt-eng",
+        "7",
+        "9"
+      ],
+      "phone": "T576576",
+      "enrollmentDetails": {
+        "7": {
+          "qualification": "Undergraduate",
+          "enrolledAt": "2026-07-14T16:26:10.149Z",
+          "objective": "Career Transition",
+          "experienceLevel": "Beginner",
+          "fullName": "divya",
+          "hoursPerWeek": "5-10 hours"
+        },
+        "9": {
+          "enrolledAt": "2026-07-14T16:30:41.254Z",
+          "qualification": "Undergraduate",
+          "experienceLevel": "Beginner",
+          "objective": "Career Transition",
+          "hoursPerWeek": "5-10 hours",
+          "fullName": "divya"
+        },
+        "prompt-eng": {
+          "qualification": "Undergraduate",
+          "enrolledAt": "2026-07-14T16:24:54.985Z",
+          "objective": "Career Transition",
+          "experienceLevel": "Beginner",
+          "hoursPerWeek": "5-10 hours",
+          "fullName": "divya"
+        }
+      }
+    },
+    {
+      "smsNotificationsEnabled": true,
+      "completedLessons": [],
+      "phone": "2542314",
+      "completedCourses": [],
+      "certificates": [],
+      "createdAt": "2026-07-16T18:00:39.560Z",
+      "badges": [
+        {
+          "name": "Aspiring Mind",
+          "icon": "Sparkles",
+          "unlockedAt": "2026-07-16T18:00:39.560Z",
+          "description": "Joined Aspireya 3D learning network",
+          "id": "badge-welcome",
+          "color": "#a855f7"
+        }
+      ],
+      "name": "siya",
+      "email": "divyadikkar96@gmail.com",
+      "role": "student",
+      "points": 100,
+      "emailNotificationsEnabled": true,
+      "id": "u_9d3ae978",
+      "streak": 1,
+      "bookmarks": [],
+      "enrolledCourses": [],
+      "enrollmentDetails": {}
+    },
+    {
+      "completedLessons": [],
+      "smsNotificationsEnabled": true,
+      "phone": "9325449841",
+      "completedCourses": [],
+      "certificates": [],
+      "createdAt": "2026-07-17T05:45:31.928Z",
+      "role": "student",
+      "badges": [
+        {
+          "name": "Aspiring Mind",
+          "unlockedAt": "2026-07-17T05:45:31.928Z",
+          "icon": "Sparkles",
+          "description": "Joined Aspireya 3D learning network",
+          "id": "badge-welcome",
+          "color": "#a855f7"
+        }
+      ],
+      "name": "divya",
+      "email": "divyadikkar12@gmail.com",
+      "emailNotificationsEnabled": true,
+      "id": "u_74778461",
+      "streak": 1,
+      "bookmarks": [],
+      "points": 100,
+      "enrolledCourses": [],
+      "enrollmentDetails": {}
+    }
+  ],
+  "passwords": {
+    "u_2ab32be1": "e5c525a8c672dec19a92559e83408c17f663ce0c031735f553598f86b84fda42",
+    "u_6867843e": "87a1d6e52e660ea2eb676e283474e4c413671b0aa8c4c75c201d0ce0b7d84c28",
+    "u_89cc152a": "6c9cad28ac7340e578c45359c5bb80f16409b2375093e468c66f4a1aff43bff1",
+    "u_a13742b0": "9fff3a3276be12a9c162304347d374e1e69fbad57db3c9dbca7a992456fecabe",
+    "u_215d665c": "e5c525a8c672dec19a92559e83408c17f663ce0c031735f553598f86b84fda42",
+    "u_9af98d3b": "39719cd113da22e9c7c793df049acda90bc25f8c3f64779518be531c34e9ef28",
+    "u_9d3ae978": "deee8231738a1b82b604267d89464a517c3f5ff3284f26e4c61bef230e0273ed",
+    "u_74778461": "e5c525a8c672dec19a92559e83408c17f663ce0c031735f553598f86b84fda42"
+  },
+  "threads": [
+    {
+      "id": "t1",
+      "title": "Welcome to Aspireya Community! 🚀",
+      "author": "Sarah Jenkins (Instructor)",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100",
+      "content": "Welcome everyone! This is your space to collaborate, discuss courses, share project code, and earn learning badges. Introduce yourself below and tell us what you are excited to build!",
+      "category": "General",
+      "date": "2026-07-03",
+      "likes": 42,
+      "tags": [
+        "welcome",
+        "community",
+        "react"
+      ],
+      "replies": [
+        {
+          "id": "r1",
+          "author": "Alex Carter",
+          "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100",
+          "content": "Thrilled to be here! Just started the Prompt Engineering course. The floating 3D particle brain on the landing page is mind-blowing.",
+          "date": "2026-07-03",
+          "likes": 15
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "title": "Need advice on System Design replication systems 🗄️",
+      "author": "Elijah K.",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100",
+      "content": "Hey devs, in a system with massive read ratios, should I lean towards Multi-Leader replication or simple Read Replicas with Single Leader? What are the synchronization lag implications?",
+      "category": "System Design",
+      "date": "2026-07-02",
+      "likes": 18,
+      "tags": [
+        "system-design",
+        "databases",
+        "replication"
+      ],
+      "replies": [
+        {
+          "id": "r2",
+          "author": "Marcus Vance (Instructor)",
+          "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100",
+          "content": "Great question. For high read/write ratio, start with single leader + read replicas. Multi-leader adds complex write-conflict resolution (LWW or CRDTs) which is overkill for standard CRUD.",
+          "date": "2026-07-03",
+          "likes": 11
+        }
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "id": "prob-fizzbuzz",
+      "title": "FizzBuzz Classic",
+      "difficulty": "Easy",
+      "category": "Basic Logic",
+      "description": "Write a function that returns an array of strings representing numbers from 1 to n. For multiples of three, add \"Fizz\" instead of the number, and for the multiples of five, add \"Buzz\". For numbers which are multiples of both three and five, add \"FizzBuzz\".",
+      "examples": [
+        {
+          "input": "n = 5",
+          "output": "[\"1\", \"2\", \"Fizz\", \"4\", \"Buzz\"]",
+          "explanation": "3 is divisible by 3 (Fizz), 5 is divisible by 5 (Buzz)."
+        }
+      ],
+      "hints": [
+        "Use the remainder (%) operator to check divisibility.",
+        "Check for 15 (both 3 and 5) first, or combine the conditions."
+      ],
+      "defaultCode": {
+        "javascript": "function fizzBuzz(n) {\n  // Write your code here\n  const result = [];\n  for (let i = 1; i <= n; i++) {\n    if (i % 15 === 0) result.push(\"FizzBuzz\");\n    else if (i % 3 === 0) result.push(\"Fizz\");\n    else if (i % 5 === 0) result.push(\"Buzz\");\n    else result.push(i.toString());\n  }\n  return result;\n}",
+        "python": "def fizzBuzz(n):\n    # Write your code here\n    result = []\n    for i in range(1, n + 1):\n        if i % 15 == 0:\n            result.append(\"FizzBuzz\")\n        elif i % 3 == 0:\n            result.append(\"Fizz\")\n        elif i % 5 == 0:\n            result.append(\"Buzz\")\n        else:\n            result.append(str(i))\n    return result"
+      },
+      "solution": "function fizzBuzz(n) {\n  const result = [];\n  for (let i = 1; i <= n; i++) {\n    if (i % 15 === 0) result.push(\"FizzBuzz\");\n    else if (i % 3 === 0) result.push(\"Fizz\");\n    else if (i % 5 === 0) result.push(\"Buzz\");\n    else result.push(i.toString());\n  }\n  return result;\n}",
+      "discussion": [
+        {
+          "id": "dfb-1",
+          "user": "Dev Guru",
+          "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100",
+          "content": "The absolute classic entry point for coding interviews! Simple yet elegant.",
+          "date": "Just now",
+          "likes": 5
+        }
+      ]
+    },
+    {
+      "id": "prob-palindrome",
+      "title": "Palindrome Check",
+      "difficulty": "Easy",
+      "category": "Strings",
+      "description": "Given a string s, return true if it is a palindrome (reads the same forward and backward, ignoring case and non-alphanumeric characters), and false otherwise.",
+      "examples": [
+        {
+          "input": "s = \"A man, a plan, a canal: Panama\"",
+          "output": "true",
+          "explanation": "\"amanaplanacanalpanama\" is a palindrome."
+        }
+      ],
+      "hints": [
+        "Clean the string first using regular expressions to keep only lowercase letters/digits.",
+        "Use two pointers starting at the beginning and end, moving inward."
+      ],
+      "defaultCode": {
+        "javascript": "function isPalindrome(s) {\n  // Write your code here\n  const clean = s.toLowerCase().replace(/[^a-z0-9]/g, \"\");\n  return clean === clean.split(\"\").reverse().join(\"\");\n}",
+        "python": "def isPalindrome(s):\n    # Write your code here\n    clean = \"\".join(c.lower() for c in s if c.isalnum())\n    return clean == clean[::-1]"
+      },
+      "solution": "function isPalindrome(s) {\n  const clean = s.toLowerCase().replace(/[^a-z0-9]/g, \"\");\n  let left = 0, right = clean.length - 1;\n  while (left < right) {\n    if (clean[left] !== clean[right]) return false;\n    left++;\n    right--;\n  }\n  return true;\n}",
+      "discussion": []
+    },
+    {
+      "id": "prob-findmax",
+      "title": "Find Maximum in Array",
+      "difficulty": "Easy",
+      "category": "Arrays",
+      "description": "Given an array of numbers, write a function that returns the largest number in the array. If the array is empty, return null.",
+      "examples": [
+        {
+          "input": "nums = [3, 9, 1, 14, 5]",
+          "output": "14"
+        }
+      ],
+      "hints": [
+        "Initialize a tracking variable with the first element or negative infinity.",
+        "Loop through each number, updating the tracking variable if the current number is larger."
+      ],
+      "defaultCode": {
+        "javascript": "function findMax(nums) {\n  // Write your code here\n  if (!nums.length) return null;\n  let max = nums[0];\n  for (let i = 1; i < nums.length; i++) {\n    if (nums[i] > max) max = nums[i];\n  }\n  return max;\n}"
+      },
+      "solution": "function findMax(nums) {\n  if (!nums || nums.length === 0) return null;\n  return Math.max(...nums);\n}",
+      "discussion": []
+    },
+    {
+      "id": "prob-1",
+      "title": "Reverse a Linked List",
+      "difficulty": "Easy",
+      "category": "Arrays",
+      "description": "Given the head of a singly linked list, reverse the list, and return its new head pointer.",
+      "examples": [
+        {
+          "input": "head = [1,2,3,4,5]",
+          "output": "[5,4,3,2,1]",
+          "explanation": "The pointers are redirected in the opposite direction."
+        }
+      ],
+      "hints": [
+        "Use an iterative approach with three pointers: prev, curr, and next.",
+        "Save curr.next before modifying curr.next pointer."
+      ],
+      "defaultCode": {
+        "javascript": "function reverseList(head) {\n  // Write your code here\n  let prev = null;\n  let curr = head;\n  while (curr) {\n    let nextTemp = curr.next;\n    curr.next = prev;\n    prev = curr;\n    curr = nextTemp;\n  }\n  return prev;\n}",
+        "python": "def reverseList(head):\n    # Write your code here\n    prev = None\n    curr = head\n    while curr:\n        next_node = curr.next\n        curr.next = prev\n        prev = curr\n        curr = next_node\n    return prev"
+      },
+      "solution": "// Elegant iterative O(N) Time and O(1) Space solution:\nfunction reverseList(head) {\n  let prev = null;\n  let curr = head;\n  while (curr) {\n    let nextTemp = curr.next;\n    curr.next = prev;\n    prev = curr;\n    curr = nextTemp;\n  }\n  return prev;\n}",
+      "discussion": [
+        {
+          "id": "d1",
+          "user": "Alex C.",
+          "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100",
+          "content": "Very clean solution! It runs in linear time. Essential interview question.",
+          "date": "3 hours ago",
+          "likes": 12
+        }
+      ]
+    },
+    {
+      "id": "prob-2",
+      "title": "Two Sum",
+      "difficulty": "Easy",
+      "category": "Arrays",
+      "description": "Given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target. You may assume that each input would have exactly one solution, and you may not use the same element twice.",
+      "examples": [
+        {
+          "input": "nums = [2,7,11,15], target = 9",
+          "output": "[0,1]",
+          "explanation": "Because nums[0] + nums[1] == 9, we return [0, 1]."
+        }
+      ],
+      "hints": [
+        "Try using a Hash Map to store the numbers you have visited and their indices."
+      ],
+      "defaultCode": {
+        "javascript": "function twoSum(nums, target) {\n  // Write your code here\n  const map = new Map();\n  for (let i = 0; i < nums.length; i++) {\n    const complement = target - nums[i];\n    if (map.has(complement)) {\n      return [map.get(complement), i];\n    }\n    map.set(nums[i], i);\n  }\n  return [];\n}"
+      },
+      "solution": "function twoSum(nums, target) {\n  const map = new Map();\n  for (let i = 0; i < nums.length; i++) {\n    const complement = target - nums[i];\n    if (map.has(complement)) {\n      return [map.get(complement), i];\n    }\n    map.set(nums[i], i);\n  }\n  return [];\n}",
+      "discussion": [
+        {
+          "id": "d2",
+          "user": "Julia R.",
+          "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100",
+          "content": "HashMap solution achieves O(N) complexity. Love it.",
+          "date": "Yesterday",
+          "likes": 24
+        }
+      ]
+    },
+    {
+      "id": "prob-3",
+      "title": "Longest Palindromic Substring",
+      "difficulty": "Medium",
+      "category": "Strings",
+      "description": "Given a string s, return the longest palindromic substring in s. A palindrome is a string that reads the same backward as forward.",
+      "examples": [
+        {
+          "input": "s = \"babad\"",
+          "output": "\"bab\"",
+          "explanation": "\"aba\" is also a valid answer."
+        }
+      ],
+      "hints": [
+        "You can expand around each character as a potential center.",
+        "Be sure to check both odd-length and even-length palindromes."
+      ],
+      "defaultCode": {
+        "javascript": "function longestPalindrome(s) {\n  // Write your code here\n}"
+      },
+      "solution": "function longestPalindrome(s) {\n  if (!s || s.length < 1) return \"\";\n  let start = 0, end = 0;\n  function expandAroundCenter(left, right) {\n    while (left >= 0 && right < s.length && s[left] === s[right]) {\n      left--;\n      right++;\n    }\n    return right - left - 1;\n  }\n  for (let i = 0; i < s.length; i++) {\n    let len1 = expandAroundCenter(i, i);\n    let len2 = expandAroundCenter(i, i + 1);\n    let len = Math.max(len1, len2);\n    if (len > end - start) {\n      start = i - Math.floor((len - 1) / 2);\n      end = i + Math.floor(len / 2);\n    }\n  }\n  return s.substring(start, end + 1);\n}",
+      "discussion": []
+    },
+    {
+      "id": "prob-anagram",
+      "title": "Valid Anagram",
+      "difficulty": "Easy",
+      "category": "Strings",
+      "description": "Given two strings s and t, return true if t is an anagram of s, and false otherwise. An Anagram is a word or phrase formed by rearranging the letters of a different word or phrase, typically using all the original letters exactly once.",
+      "examples": [
+        {
+          "input": "s = \"anagram\", t = \"nagaram\"",
+          "output": "true"
+        },
+        {
+          "input": "s = \"rat\", t = \"car\"",
+          "output": "false"
+        }
+      ],
+      "hints": [
+        "If lengths are different, they cannot be anagrams.",
+        "You can sort both strings and compare them, or count characters using a frequency map."
+      ],
+      "defaultCode": {
+        "javascript": "function isAnagram(s, t) {\n  // Write your code here\n  if (s.length !== t.length) return false;\n  const count = {};\n  for (let char of s) {\n    count[char] = (count[char] || 0) + 1;\n  }\n  for (let char of t) {\n    if (!count[char]) return false;\n    count[char]--;\n  }\n  return true;\n}",
+        "python": "def isAnagram(s, t):\n    # Write your code here\n    if len(s) != len(t):\n        return False\n    return sorted(s) == sorted(t)"
+      },
+      "solution": "function isAnagram(s, t) {\n  if (s.length !== t.length) return false;\n  const count = {};\n  for (let char of s) {\n    count[char] = (count[char] || 0) + 1;\n  }\n  for (let char of t) {\n    if (!count[char]) return false;\n    count[char]--;\n  }\n  return true;\n}",
+      "discussion": []
+    },
+    {
+      "id": "prob-fibonacci",
+      "title": "Fibonacci Number",
+      "difficulty": "Easy",
+      "category": "Basic Logic",
+      "description": "The Fibonacci numbers, commonly denoted F(n) form a sequence, called the Fibonacci sequence, such that each number is the sum of the two preceding ones, starting from 0 and 1. Given n, calculate F(n).",
+      "examples": [
+        {
+          "input": "n = 4",
+          "output": "3",
+          "explanation": "F(4) = F(3) + F(2) = 2 + 1 = 3."
+        }
+      ],
+      "hints": [
+        "Solve recursively (though slow without memoization), or iteratively using two tracking variables.",
+        "With the iterative approach, build from bottom up starting with F(0)=0 and F(1)=1."
+      ],
+      "defaultCode": {
+        "javascript": "function fib(n) {\n  // Write your code here\n  if (n <= 1) return n;\n  let a = 0, b = 1;\n  for (let i = 2; i <= n; i++) {\n    let temp = a + b;\n    a = b;\n    b = temp;\n  }\n  return b;\n}",
+        "python": "def fib(n):\n    # Write your code here\n    if n <= 1: return n\n    a, b = 0, 1\n    for _ in range(2, n + 1):\n        a, b = b, a + b\n    return b"
+      },
+      "solution": "function fib(n) {\n  if (n <= 1) return n;\n  let prev2 = 0, prev1 = 1;\n  for (let i = 2; i <= n; i++) {\n    let current = prev1 + prev2;\n    prev2 = prev1;\n    prev1 = current;\n  }\n  return prev1;\n}",
+      "discussion": []
+    },
+    {
+      "id": "prob-factorial",
+      "title": "Factorial Calculator",
+      "difficulty": "Easy",
+      "category": "Basic Logic",
+      "description": "Write a function that calculates the factorial of a non-negative integer n. The factorial of n (denoted as n!) is the product of all positive integers less than or equal to n.",
+      "examples": [
+        {
+          "input": "n = 5",
+          "output": "120",
+          "explanation": "5! = 5 * 4 * 3 * 2 * 1 = 120."
+        }
+      ],
+      "hints": [
+        "The factorial of 0 is 1.",
+        "You can compute this using a simple for loop from 1 to n, or recursively."
+      ],
+      "defaultCode": {
+        "javascript": "function factorial(n) {\n  // Write your code here\n  if (n === 0 || n === 1) return 1;\n  let result = 1;\n  for (let i = 2; i <= n; i++) {\n    result *= i;\n  }\n  return result;\n}",
+        "python": "def factorial(n):\n    # Write your code here\n    if n <= 1: return 1\n    result = 1\n    for i in range(2, n + 1):\n        result *= i\n    return result"
+      },
+      "solution": "function factorial(n) {\n  if (n === 0 || n === 1) return 1;\n  let result = 1;\n  for (let i = 2; i <= n; i++) {\n    result *= i;\n  }\n  return result;\n}",
+      "discussion": []
+    },
+    {
+      "id": "prob-chunkarray",
+      "title": "Chunk Array",
+      "difficulty": "Easy",
+      "category": "Arrays",
+      "description": "Given an array and a chunk size, divide the array into subarrays where each subarray is of length size. The last subarray may contain fewer than size elements.",
+      "examples": [
+        {
+          "input": "arr = [1, 2, 3, 4, 5], size = 2",
+          "output": "[[1, 2], [3, 4], [5]]"
+        }
+      ],
+      "hints": [
+        "You can use the Array.prototype.slice() method inside a loop.",
+        "Increment your loop counter by the chunk size on each iteration."
+      ],
+      "defaultCode": {
+        "javascript": "function chunk(arr, size) {\n  // Write your code here\n  const chunked = [];\n  for (let i = 0; i < arr.length; i += size) {\n    chunked.push(arr.slice(i, i + size));\n  }\n  return chunked;\n}",
+        "python": "def chunk(arr, size):\n    # Write your code here\n    return [arr[i:i + size] for i in range(0, len(arr), size)]"
+      },
+      "solution": "function chunk(arr, size) {\n  const chunked = [];\n  for (let i = 0; i < arr.length; i += size) {\n    chunked.push(arr.slice(i, i + size));\n  }\n  return chunked;\n}",
+      "discussion": []
+    },
+    {
+      "id": "prob-removeduplicates",
+      "title": "Remove Duplicates from Array",
+      "difficulty": "Easy",
+      "category": "Arrays",
+      "description": "Given an array of values, return a new array with all duplicate values removed, keeping only the first occurrence of each element.",
+      "examples": [
+        {
+          "input": "arr = [1, 2, 2, 3, 4, 4, 1]",
+          "output": "[1, 2, 3, 4]"
+        }
+      ],
+      "hints": [
+        "JavaScript Set is a collection of unique values.",
+        "You can convert an array to a Set and then back to an array using the spread operator."
+      ],
+      "defaultCode": {
+        "javascript": "function removeDuplicates(arr) {\n  // Write your code here\n  return [...new Set(arr)];\n}",
+        "python": "def removeDuplicates(arr):\n    # Write your code here\n    # Note: in Python 3.7+ standard dictionaries preserve insertion order\n    return list(dict.fromkeys(arr))"
+      },
+      "solution": "function removeDuplicates(arr) {\n  return Array.from(new Set(arr));\n}",
+      "discussion": []
+    },
+    {
+      "id": "prob-countvowels",
+      "title": "Count Vowels",
+      "difficulty": "Easy",
+      "category": "Strings",
+      "description": "Given a string str, return the count of vowels (a, e, i, o, u) present in the string. Case should be ignored.",
+      "examples": [
+        {
+          "input": "str = \"Aspireya Network\"",
+          "output": "6",
+          "explanation": "Vowels: A, i, e, a, e, o (6 in total)"
+        }
+      ],
+      "hints": [
+        "Convert the string to lowercase first.",
+        "Check each character against a string or set of vowels, or use a regular expression."
+      ],
+      "defaultCode": {
+        "javascript": "function countVowels(str) {\n  // Write your code here\n  const matches = str.match(/[aeiou]/gi);\n  return matches ? matches.length : 0;\n}",
+        "python": "def countVowels(s):\n    # Write your code here\n    vowels = set(\"aeiouAEIOU\")\n    return sum(1 for char in s if char in vowels)"
+      },
+      "solution": "function countVowels(str) {\n  const matches = str.match(/[aeiou]/gi);\n  return matches ? matches.length : 0;\n}",
+      "discussion": []
+    }
+  ],
+  "bookings": [
+    {
+      "email": "siya@20gmail.com",
+      "fee": 100,
+      "plan": "standard",
+      "id": "SCH-FAC-183524",
+      "status": "Requested",
+      "schemeTitle": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Yojna (EBC)",
+      "date": "July 11, 2026",
+      "schemeId": "mahadbt-ebc",
+      "phone": "27146724572",
+      "expert": "Rohan K. (Scholarship Consultant)",
+      "studentName": "siya "
+    },
+    {
+      "email": "divyadikkar07@gmail.com",
+      "fee": 100,
+      "plan": "standard",
+      "expert": "Neha P. (Social Welfare Analyst)",
+      "studentName": "divya",
+      "schemeId": "mahadbt-obc",
+      "phone": "09325449841",
+      "date": "July 11, 2026",
+      "id": "SCH-FAC-229401",
+      "status": "Requested",
+      "schemeTitle": "Post Matric Scholarship to OBC Students"
+    },
+    {
+      "plan": "standard",
+      "fee": 100,
+      "email": "divyadikkar07@gmail.com",
+      "phone": "15465215465",
+      "schemeId": "mahadbt-obc",
+      "studentName": "divya",
+      "expert": "Amit S. (Senior DBT Facilitator)",
+      "schemeTitle": "Post Matric Scholarship to OBC Students",
+      "status": "Requested",
+      "id": "SCH-FAC-880068",
+      "date": "July 16, 2026"
+    }
+  ],
+  "applications": [
+    {
+      "userId": "guest",
+      "scholarshipId": "general-consult",
+      "scholarshipName": "Comprehensive Consultation",
+      "amountPaid": 100,
+      "formFields": {
+        "fullName": "divya",
+        "phone": "42422",
+        "email": "divyadikkar07@gmail.com",
+        "college": "govt",
+        "course": "btech",
+        "year": "2nd",
+        "aadhaar": "",
+        "notes": "",
+        "fileBase64": ""
+      },
+      "id": "APP_1784545426085_wjz711a",
+      "applicationId": "ASP202600009",
+      "paymentId": "pay_TFjXwANKf8OpLk",
+      "orderId": "order_TFjXILEQ1rHa9q",
+      "status": "Pending Review",
+      "createdAt": "2026-07-20T11:03:46.085Z"
+    },
+    {
+      "userId": "u_74778461",
+      "scholarshipId": "general-consult",
+      "scholarshipName": "Comprehensive Consultation",
+      "amountPaid": 100,
+      "formFields": {
+        "fullName": "divya",
+        "phone": "9325449841",
+        "email": "divyadikkar01@gmail.com",
+        "college": "government College",
+        "course": "Computer",
+        "year": "2rd year",
+        "aadhaar": "",
+        "notes": "",
+        "fileBase64": ""
+      },
+      "id": "APP_1784267296483_cp2xmmb",
+      "applicationId": "ASP202600008",
+      "paymentId": "pay_TESZG0AsBmyJIM",
+      "orderId": "order_TESZ5F3ejIe7rd",
+      "status": "Pending Review",
+      "createdAt": "2026-07-17T05:48:16.483Z"
+    },
+    {
+      "userId": "u_74778461",
+      "scholarshipId": "general-consult",
+      "scholarshipName": "Comprehensive Consultation",
+      "amountPaid": 100,
+      "formFields": {
+        "fullName": "divya",
+        "phone": "9325449841",
+        "email": "divyadikkar01@gmail.com",
+        "college": "government College",
+        "course": "Computer",
+        "year": "2rd year",
+        "aadhaar": "",
+        "notes": "",
+        "fileBase64": ""
+      },
+      "id": "APP_1784267222700_rc2r8vy",
+      "applicationId": "ASP202600007",
+      "paymentId": "pay_TESXucGmuR0DLn",
+      "orderId": "order_TESXfGHkUO7KZb",
+      "status": "Pending Review",
+      "createdAt": "2026-07-17T05:47:02.700Z"
+    },
+    {
+      "userId": "u_215d665c",
+      "scholarshipId": "general-consult",
+      "scholarshipName": "Comprehensive Consultation",
+      "amountPaid": 100,
+      "formFields": {
+        "fullName": "divya",
+        "phone": "1468461",
+        "email": "divyadikkar01@gmail.com",
+        "college": "government College",
+        "course": "Computer",
+        "year": "2rd year",
+        "aadhaar": "",
+        "notes": "",
+        "fileBase64": ""
+      },
+      "id": "APP_1784225398182_h8ucs7u",
+      "applicationId": "ASP202600006",
+      "paymentId": "pay_TEGfcYBPp2ok21",
+      "orderId": "order_TEGfKb25X4YDSY",
+      "status": "Pending Review",
+      "createdAt": "2026-07-16T18:09:58.182Z"
+    },
+    {
+      "userId": "u_215d665c",
+      "scholarshipId": "general-consult",
+      "scholarshipName": "Comprehensive Consultation",
+      "amountPaid": 100,
+      "formFields": {
+        "fullName": "divya",
+        "phone": "9325449841",
+        "email": "divyadikkar01@gmail.com",
+        "college": "government College",
+        "course": "Computer",
+        "year": "2rd year",
+        "aadhaar": "",
+        "notes": "",
+        "fileBase64": ""
+      },
+      "id": "APP_1784225022865_a0e1q0a",
+      "applicationId": "ASP202600005",
+      "paymentId": "pay_TEGZ1V3sbEvwOS",
+      "orderId": "order_TEGYm9xLS4eTU8",
+      "status": "Pending Review",
+      "createdAt": "2026-07-16T18:03:42.865Z"
+    },
+    {
+      "userId": "u_215d665c",
+      "scholarshipId": "general-consult",
+      "scholarshipName": "Comprehensive Consultation",
+      "amountPaid": 100,
+      "formFields": {
+        "fullName": "divya",
+        "phone": "9325449841",
+        "email": "divyadikkar01@gmail.com",
+        "college": "government College",
+        "course": "Computer",
+        "year": "2rd year",
+        "aadhaar": "",
+        "notes": "",
+        "fileBase64": ""
+      },
+      "id": "APP_1784223778678_0iu5pjh",
+      "applicationId": "ASP202600004",
+      "paymentId": "pay_TEGCBZhTx0nFhh",
+      "orderId": "order_TEGBqvq805UtGJ",
+      "status": "Pending Review",
+      "createdAt": "2026-07-16T17:42:58.678Z"
+    },
+    {
+      "userId": "u_215d665c",
+      "scholarshipId": 4,
+      "scholarshipName": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Yojna (EBC)",
+      "amountPaid": 100,
+      "formFields": {
+        "fullName": "divya",
+        "phone": "9325449841",
+        "email": "divyadikkar01@gmail.com",
+        "college": "government College",
+        "course": "Computer",
+        "year": "2rd year",
+        "aadhaar": "",
+        "notes": "",
+        "fileBase64": ""
+      },
+      "id": "APP_1784220255550_asy7255",
+      "applicationId": "ASP202600003",
+      "paymentId": "pay_TEFCrjeZwimVaB",
+      "orderId": "order_TEFCOeMlmx0U8R",
+      "status": "Pending Review",
+      "createdAt": "2026-07-16T16:44:15.551Z"
+    },
+    {
+      "userId": "u_215d665c",
+      "scholarshipId": 22,
+      "scholarshipName": "AICTE Pragati Scholarship Scheme for Girl Students",
+      "amountPaid": 100,
+      "formFields": {
+        "fullName": "divya",
+        "phone": "9325449841",
+        "email": "divyadikkar01@gmail.com",
+        "college": "government College",
+        "course": "Computer",
+        "year": "2rd year",
+        "aadhaar": "",
+        "notes": "",
+        "fileBase64": ""
+      },
+      "id": "APP_1784144129791_kcxu0vk",
+      "applicationId": "ASP202600002",
+      "paymentId": "pay_TDtasucXZpSaji",
+      "orderId": "order_TDtZHfCHXEIIqQ",
+      "status": "Pending Review",
+      "createdAt": "2026-07-15T19:35:29.791Z"
+    },
+    {
+      "userId": "u_215d665c",
+      "scholarshipId": 4,
+      "scholarshipName": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Yojna (EBC)",
+      "amountPaid": 100,
+      "formFields": {
+        "fullName": "divya",
+        "phone": "9325449841",
+        "email": "divyadikkar01@gmail.com",
+        "college": "government College",
+        "course": "Computer",
+        "year": "2rd year",
+        "aadhaar": "982726201659",
+        "notes": "no",
+        "fileBase64": ""
+      },
+      "id": "APP_1784141479907_226m8sm",
+      "applicationId": "ASP202600001",
+      "paymentId": "pay_TDspmGkvf8cMQr",
+      "orderId": "order_TDsnY5Fv6Saprf",
+      "status": "Pending Review",
+      "createdAt": "2026-07-15T18:51:19.907Z"
+    }
+  ]
+}

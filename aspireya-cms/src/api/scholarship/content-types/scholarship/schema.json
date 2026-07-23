@@ -1,0 +1,72 @@
+{
+  "kind": "collectionType",
+  "collectionName": "scholarships",
+  "info": {
+    "singularName": "scholarship",
+    "pluralName": "scholarships",
+    "displayName": "Scholarship",
+    "description": "Scholarship opportunities for students"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "scholarshipId": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "department": {
+      "type": "string"
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "OBC",
+        "SC",
+        "ST",
+        "EBC",
+        "Minority",
+        "Girls",
+        "All"
+      ]
+    },
+    "platform": {
+      "type": "enumeration",
+      "enum": [
+        "MahaDBT",
+        "National Scholarship Portal (NSP)",
+        "AICTE Portal",
+        "State Government"
+      ]
+    },
+    "eligibility": {
+      "type": "text"
+    },
+    "incomeLimit": {
+      "type": "string"
+    },
+    "benefits": {
+      "type": "text"
+    },
+    "requiredDocuments": {
+      "type": "json"
+    },
+    "portalUrl": {
+      "type": "string"
+    },
+    "enableAssistance": {
+      "type": "boolean",
+      "default": true
+    },
+    "assistanceFee": {
+      "type": "integer",
+      "default": 100
+    }
+  }
+}

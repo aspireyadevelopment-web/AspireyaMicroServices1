@@ -1,0 +1,6 @@
+{
+  "name": "Aspireya",
+  "description": "A modern 3D AI-inspired learning platform for coding, development, and system design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

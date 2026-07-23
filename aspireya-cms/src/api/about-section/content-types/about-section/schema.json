@@ -1,0 +1,29 @@
+﻿{
+    "attributes":  {
+                       "title":  {
+                                     "type":  "string"
+                                 },
+                       "content":  {
+                                       "type":  "text"
+                                   },
+                       "vision":  {
+                                      "type":  "text"
+                                  },
+                       "mission":  {
+                                       "type":  "text"
+                                   }
+                   },
+    "pluginOptions":  {
+
+                      },
+    "kind":  "singleType",
+    "collectionName":  "about-sections",
+    "options":  {
+                    "draftAndPublish":  true
+                },
+    "info":  {
+                 "pluralName":  "about-sections",
+                 "displayName":  "about-section",
+                 "singularName":  "about-section"
+             }
+}

@@ -1,0 +1,32 @@
+﻿{
+    "attributes":  {
+                       "bio":  {
+                                   "type":  "text"
+                               },
+                       "image":  {
+                                     "type":  "string"
+                                 },
+                       "name":  {
+                                    "type":  "string"
+                                },
+                       "company":  {
+                                       "type":  "string"
+                                   },
+                       "role":  {
+                                    "type":  "string"
+                                }
+                   },
+    "pluginOptions":  {
+
+                      },
+    "kind":  "collectionType",
+    "collectionName":  "mentors",
+    "options":  {
+                    "draftAndPublish":  true
+                },
+    "info":  {
+                 "pluralName":  "mentors",
+                 "displayName":  "mentor",
+                 "singularName":  "mentor"
+             }
+}

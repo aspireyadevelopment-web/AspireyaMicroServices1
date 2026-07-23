@@ -1,0 +1,26 @@
+﻿{
+    "attributes":  {
+                       "title":  {
+                                     "type":  "string"
+                                 },
+                       "description":  {
+                                           "type":  "text"
+                                       },
+                       "icon":  {
+                                    "type":  "string"
+                                }
+                   },
+    "pluginOptions":  {
+
+                      },
+    "kind":  "collectionType",
+    "collectionName":  "features",
+    "options":  {
+                    "draftAndPublish":  true
+                },
+    "info":  {
+                 "pluralName":  "features",
+                 "displayName":  "feature",
+                 "singularName":  "feature"
+             }
+}
